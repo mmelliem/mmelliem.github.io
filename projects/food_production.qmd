@@ -1,0 +1,28 @@
+---
+title: "Global Food Production Visualization"
+---
+
+![table](../assets/food_production/table.png){width=45%} 
+
+## Overview
+
+This is an interactive dashboard that explores global food production trends and their associated environmental impacts. Visualizations present the increase in food production categories over time, as well as their effects on greenhouse gas emissions, land use, and water consumption.
+
+## Implementation
+
+I built this application in R Shiny, it combines multiple Our World in Data datasets. Visualization choices were guided by the structure of the data an the need to make comparisons across food categories, geographic regions, and time periods. Such visualization choices include:
+
+- Cloropleth maps that show production of meat categories by country, and are adjustable by year
+- An animated linegraph that shows the increase in global production of meat categories from 1961 to 2023 
+- Bar charts that compare greenhouse gas emissions, land use, and freshwater use per category of food product
+- A stacked bar chart that illustrates US public attitudes toward dietary choices over time
+- Corresponding tables alongside all visualizations that are readable from screen-readers
+
+## Tools Used
+
+R Shiny • Posit Connect Cloud
+
+## Links
+
+- [Live Application](https://01a25454-c79a-bfee-ead0-d73d31c358a8.share.connect.posit.cloud/)
+- [GitHub Repository](https://github.com/mmelliem/food_production_visualization)
