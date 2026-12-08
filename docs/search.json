@@ -11,7 +11,7 @@
     "href": "index.html#projects",
     "title": "Melanie Medina",
     "section": "Projects",
-    "text": "Projects\n\n\n\nAudio Description Selection\nUsing lightweight a ML model to select the best AI-generated audio descriptions for TV scenes.\n\n\n\nSupervised vs Self-Supervised Learning on Audio\nComparing deep neural networks on how they process speech and music classification tasks.\n\n\n(projects/block.qmd)\nBlock Museum Calendar Automation\nAutomated Outlook calendar export pipeline using Power Automate.\n\n\n\nGlobal Food Production Visualization\nAn interactive Shiny app for visualizing the environmental impacts of food production."
+    "text": "Projects\n\n\n\nAudio Description Selection\nUsing lightweight a ML model to select the best AI-generated audio descriptions for TV scenes.\n\n\n\nSupervised vs Self-Supervised Learning on Audio\nComparing deep neural networks on how they process speech and music classification tasks.\n\n\n\nBlock Museum Calendar Automation\nAutomated Outlook calendar export pipeline using Power Automate.\n\n\n\nGlobal Food Production Visualization\nAn interactive Shiny app for visualizing the environmental impacts of food production."
   },
   {
     "objectID": "projects/supervised_vs_ssl.html",
@@ -91,18 +91,11 @@
     "text": "Repository Link\n\nGitHub Repository"
   },
   {
-    "objectID": "projects/food_production.html",
-    "href": "projects/food_production.html",
-    "title": "Global Food Production Visualization",
-    "section": "",
-    "text": "table"
-  },
-  {
     "objectID": "projects/food_production.html#overview",
     "href": "projects/food_production.html#overview",
     "title": "Global Food Production Visualization",
     "section": "Overview",
-    "text": "Overview\nThis is an interactive dashboard that explores global food production trends and their associated environmental impacts. Visualizations present the increase in food production categories over time, as well as their effects on greenhouse gas emissions, land use, and water consumption."
+    "text": "Overview\nThis is an interactive dashboard that explores global food production trends and their associated environmental impacts. Visualizations present the increase in food production categories over time, as well as their effects on greenhouse gas emissions, land use, and water consumption.\nSee the application here"
   },
   {
     "objectID": "projects/food_production.html#implementation",
