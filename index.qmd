@@ -50,9 +50,9 @@ Automated Outlook calendar export pipeline using Power Automate.
 :::
 
 :::{.g-col-12 .g-col-md-6}
-[![](assets/food_production/world_map.png)](projects/food_production.qmd.qmd)
+[![](assets/food_production/world_map.png)](projects/food_production.qmd)
 
-**[Global Food Production Visualization](projects/food_production.qmd.qmd)**
+**[Global Food Production Visualization](projects/food_production.qmd)**
 
 An interactive Shiny app for visualizing the environmental impacts of food production.
 :::

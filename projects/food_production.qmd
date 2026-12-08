@@ -2,7 +2,7 @@
 title: "Global Food Production Visualization"
 ---
 
-![table](../assets/food_production/table.png){width=45%} 
+![](../assets/food_production/table.png){width=45%} 
 
 ## Overview
 
