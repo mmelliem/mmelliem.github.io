@@ -11,7 +11,7 @@
     "href": "index.html#projects",
     "title": "Melanie Medina",
     "section": "Projects",
-    "text": "Projects\n\n\n\nAudio Description Selection\nUsing lightweight a ML model to select the best AI-generated audio descriptions for TV scenes.\n\n\n\nSupervised vs Self-Supervised Learning on Audio\nComparing deep neural networks on how they process speech and music classification tasks.\n\n\n\nBlock Museum Calendar Automation\nAutomated Outlook calendar export pipeline using Power Automate."
+    "text": "Projects\n\n\n\nAudio Description Selection\nUsing lightweight a ML model to select the best AI-generated audio descriptions for TV scenes.\n\n\n\nSupervised vs Self-Supervised Learning on Audio\nComparing deep neural networks on how they process speech and music classification tasks.\n\n\n(projects/block.qmd)\nBlock Museum Calendar Automation\nAutomated Outlook calendar export pipeline using Power Automate.\n\n\n\nGlobal Food Production Visualization\nAn interactive Shiny app for visualizing the environmental impacts of food production."
   },
   {
     "objectID": "projects/supervised_vs_ssl.html",
@@ -131,5 +131,40 @@
     "title": "Audio Description Selection",
     "section": "Links",
     "text": "Links\n\nGitHub Repository\nResearch Proposal\nFinal Report"
+  },
+  {
+    "objectID": "projects/food_production.html",
+    "href": "projects/food_production.html",
+    "title": "Global Food Production Visualization",
+    "section": "",
+    "text": "table"
+  },
+  {
+    "objectID": "projects/food_production.html#overview",
+    "href": "projects/food_production.html#overview",
+    "title": "Global Food Production Visualization",
+    "section": "Overview",
+    "text": "Overview\nThis is an interactive dashboard that explores global food production trends and their associated environmental impacts. Visualizations present the increase in food production categories over time, as well as their effects on greenhouse gas emissions, land use, and water consumption."
+  },
+  {
+    "objectID": "projects/food_production.html#implementation",
+    "href": "projects/food_production.html#implementation",
+    "title": "Global Food Production Visualization",
+    "section": "Implementation",
+    "text": "Implementation\nI built this application in R Shiny, it combines multiple Our World in Data datasets. Visualization choices were guided by the structure of the data an the need to make comparisons across food categories, geographic regions, and time periods. Such visualization choices include:\n\nCloropleth maps that show production of meat categories by country, and are adjustable by year\nAn animated linegraph that shows the increase in global production of meat categories from 1961 to 2023\nBar charts that compare greenhouse gas emissions, land use, and freshwater use per category of food product\nA stacked bar chart that illustrates US public attitudes toward dietary choices over time\nCorresponding tables alongside all visualizations that are readable from screen-readers"
+  },
+  {
+    "objectID": "projects/food_production.html#tools-used",
+    "href": "projects/food_production.html#tools-used",
+    "title": "Global Food Production Visualization",
+    "section": "Tools Used",
+    "text": "Tools Used\nR Shiny • Posit Connect Cloud"
+  },
+  {
+    "objectID": "projects/food_production.html#links",
+    "href": "projects/food_production.html#links",
+    "title": "Global Food Production Visualization",
+    "section": "Links",
+    "text": "Links\n\nLive Application\nGitHub Repository"
   }
 ]
