@@ -42,7 +42,7 @@ Comparing deep neural networks on how they process speech and music classificati
 :::
 
 :::{.g-col-12 .g-col-md-6}
-[![](assets/block/required-fields-template.png)]{width=45%}(projects/block.qmd)
+[![](assets/block/required-fields-template.png)](projects/block.qmd)
 
 **[Block Museum Calendar Automation](projects/block.qmd)**
 
